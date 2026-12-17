@@ -1,5 +1,5 @@
 Credit Card Default Prediction – Comparative Analysis of Boosting Algorithms
-  
+  Python Machine Learning Jupyter
 Project Overview
 This project applies supervised machine learning to predict whether a credit card customer will default on their next month's payment. Four boosting algorithms are compared using predictive performance, computational efficiency and feature importance to understand their suitability for financial risk assessment.
 Business Objective
